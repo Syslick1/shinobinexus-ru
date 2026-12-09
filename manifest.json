@@ -1,10 +1,10 @@
 {
-  "version": "0.9",
+  "version": "0.9.1",
   "zip_url": "https://raw.githubusercontent.com/Syslick1/shinobinexus-ru/main/translation.zip",
-  "sha256": "ef63d1b326a54e0881da9dab9cedb1312fdb69c51880e55eaa9a1d7c02eac377",
-  "size": 10431686,
+  "sha256": "38ea582eb88ed5680d4e62b28d8aab18215edb2ac0bb544fd8b3d1ddb0573933",
+  "size": 10803495,
   "files_text": 2,
-  "files_textures": 15,
+  "files_textures": 26,
   "total_lines": 10226,
-  "notes": "Тест"
+  "notes": "Текстуры"
 }
