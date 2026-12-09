@@ -1,10 +1,159 @@
 {
-  "version": "0.9.1",
-  "zip_url": "https://raw.githubusercontent.com/Syslick1/shinobinexus-ru/main/translation.zip",
-  "sha256": "38ea582eb88ed5680d4e62b28d8aab18215edb2ac0bb544fd8b3d1ddb0573933",
-  "size": 10803495,
-  "files_text": 2,
-  "files_textures": 26,
-  "total_lines": 10226,
-  "notes": "Текстуры"
+  "schema": 2,
+  "version": "0.9.3",
+  "min_plugin_version": "1.0.5",
+  "total_lines": 10200,
+  "notes": "Смена загрузки файлов русификатора",
+  "files": [
+    {
+      "path": "Text/ShinobiNEXUS_RU.txt",
+      "sha256": "49cedc984cad0c6a71a2c749cd7e30b7e21a2cecbf67dcac4db1f089dc5e64ca",
+      "size": 1510444
+    },
+    {
+      "path": "Textures/UI_T_Battle_Attack_Text.png",
+      "sha256": "77a54dc27913beb2896d61e7639ac7aa0a8f4c6ab7234d956c3b2199be9244b6",
+      "size": 8937
+    },
+    {
+      "path": "Textures/UI_T_Comic_01001.png",
+      "sha256": "61872c407ac2b9a9ff45196c21144a62ce96c743a257779d2890b3e16484e18d",
+      "size": 728556
+    },
+    {
+      "path": "Textures/UI_T_Comic_01003.png",
+      "sha256": "e99e7a0c4036f8490c0266dd4ac73411d9a90e2910926e2464c6f558d899a2f1",
+      "size": 723200
+    },
+    {
+      "path": "Textures/UI_T_Comic_01005.png",
+      "sha256": "686b12925150a19d6cb1538d7c83397b2cd3681eb651983597e8499cef01d75e",
+      "size": 714985
+    },
+    {
+      "path": "Textures/UI_T_Comic_01006.png",
+      "sha256": "1998718429e0b26551a17287bc6d75f37506710441f4d250ebe3cfd72b354e47",
+      "size": 799387
+    },
+    {
+      "path": "Textures/UI_T_Comic_01007.png",
+      "sha256": "ca9332411d8d7a5faeb60e92582d15452b5a4ddab4e528a73048af3a6cb4965a",
+      "size": 753656
+    },
+    {
+      "path": "Textures/UI_T_Comic_01008.png",
+      "sha256": "6035ee7c39453d84eb3d7450b21a81a62feb6f9c396f010df435a4e0a829689d",
+      "size": 819527
+    },
+    {
+      "path": "Textures/UI_T_Comic_01009.png",
+      "sha256": "c11230ad20795e2cfa95a86d49d60390665db8016e37bc1dc8ad0729e884bc18",
+      "size": 754996
+    },
+    {
+      "path": "Textures/UI_T_Comic_01010.png",
+      "sha256": "2d97f43611eb9de740037b4e71a7f9dd5c110ba194fefcdfc7f780c38ee70635",
+      "size": 683982
+    },
+    {
+      "path": "Textures/UI_T_Comic_01011.png",
+      "sha256": "a6465412dc942936318391c374477a22002a7a742259ae6f6c0864fde2b51abd",
+      "size": 784764
+    },
+    {
+      "path": "Textures/UI_T_Comic_01012.png",
+      "sha256": "0ea8785044a18a40ad9e63609bbd4685e90cdaceb72b84a72c232827f70905a9",
+      "size": 778556
+    },
+    {
+      "path": "Textures/UI_T_Comic_01013.png",
+      "sha256": "3649b94d09780c032054ab574e3369e447b18657f893194da4269dc4447a83cc",
+      "size": 768795
+    },
+    {
+      "path": "Textures/UI_T_Comic_01014.png",
+      "sha256": "facc783e72918d6a2bbfc70d3fe82ce47cc57a9469dc7e86f6258a95f92bb381",
+      "size": 676932
+    },
+    {
+      "path": "Textures/UI_T_Comic_01015.png",
+      "sha256": "ef2be64777dae590854f6f883fc99f877689bf4d35664b7442408824341be3a3",
+      "size": 768697
+    },
+    {
+      "path": "Textures/UI_T_Home_Btn_Menu_Quest_Title.png",
+      "sha256": "54944b9f004890675e1e11f2cbc0314528bf9654aa93bd5d9b1a878f1a2414e8",
+      "size": 30534
+    },
+    {
+      "path": "Textures/UI_T_Home_Btn_Menu_Shinoneku.png",
+      "sha256": "dec9c96439cf19a22d85265bf5f86ff6820d7656cb162fe35afd7c20119c4172",
+      "size": 110978
+    },
+    {
+      "path": "Textures/UI_T_Home_Btn_Menu_Shop.png",
+      "sha256": "37fd88c2efd38bb4e31819411c7346bbda60c34557ca084a0acb76b08ddd8814",
+      "size": 44960
+    },
+    {
+      "path": "Textures/UI_T_Home_Btn_Menu_Spa.png",
+      "sha256": "1cca53327b2a14a63d3cdd5beff8375e672505c124a820ed19898b25fda0a1bd",
+      "size": 44103
+    },
+    {
+      "path": "Textures/UI_T_Home_MainMenu_Base_Exchange.png",
+      "sha256": "4939286297e0d9d0157b86356c0dd5a10da03c8d94f8fcd05472a414ff9cfa56",
+      "size": 21208
+    },
+    {
+      "path": "Textures/UI_T_Home_MainMenu_Base_Gacha.png",
+      "sha256": "8b5ffa2ff3550561a67e112d05ee1762adab1fdc4a3f7824e9f9b90407e366f6",
+      "size": 29984
+    },
+    {
+      "path": "Textures/UI_T_Home_MainMenu_Base_Home.png",
+      "sha256": "c727d477b98f06fe51e514db3e7a7516fd6911ef09de2562a3a86454fddb66fb",
+      "size": 21073
+    },
+    {
+      "path": "Textures/UI_T_Home_MainMenu_Base_Story.png",
+      "sha256": "694a272def8c43755690d7ca949068d5a369ab466f77fb8bc7d719db2d496fb9",
+      "size": 29625
+    },
+    {
+      "path": "Textures/UI_T_Home_MainMenu_Base_Training.png",
+      "sha256": "a2cd32ede22d53c7a420ad9779f02600d64fd37adc8d55d206183bf0999c5172",
+      "size": 34360
+    },
+    {
+      "path": "Textures/UI_T_Home_MainMenu_Btn_Exchange_Text.png",
+      "sha256": "7382cbc5580e83536d5bb19c40b214409c5f7e8ac11e081fc6e7e0e684aad14a",
+      "size": 8315
+    },
+    {
+      "path": "Textures/UI_T_Home_MainMenu_Btn_Gacha_Text.png",
+      "sha256": "eacb755f6e9571bed42b5a3db8912c4007ca9cd21dd29beaced7fa88ca519481",
+      "size": 13250
+    },
+    {
+      "path": "Textures/UI_T_Home_MainMenu_Btn_Home_Text.png",
+      "sha256": "9bd90f557b15bea6a036974c151fe1299415f64fda16424e71be68f8cc469063",
+      "size": 11604
+    },
+    {
+      "path": "Textures/UI_T_Home_MainMenu_Btn_Story_Text.png",
+      "sha256": "faa219ccc6d7dd44b6af4ec1e54de90a1f04d3f14f58b2ea4fd831c7a6493404",
+      "size": 14036
+    },
+    {
+      "path": "Textures/UI_T_Title_Logo_Company.png",
+      "sha256": "bb7943a49fffd651ed2f916ef651728f0609e805546fb077545c8ebd2f1b65b3",
+      "size": 304206
+    },
+    {
+      "path": "Textures/UI_T_Title_Mess_TapToStart.png",
+      "sha256": "ad3348eecada91f0cce7884af89ad70aad21a134ac64c1c552867a1074c0d2b7",
+      "size": 3356
+    }
+  ]
 }
