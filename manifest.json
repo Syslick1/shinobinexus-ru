@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "version": "0.9.3",
+  "version": "1.0.0",
   "min_plugin_version": "1.0.5",
   "total_lines": 10200,
-  "notes": "Смена загрузки файлов русификатора",
+  "notes": "релиз",
   "files": [
     {
       "path": "Text/ShinobiNEXUS_RU.txt",
-      "sha256": "49cedc984cad0c6a71a2c749cd7e30b7e21a2cecbf67dcac4db1f089dc5e64ca",
-      "size": 1510444
+      "sha256": "07bb1c695adc81c90e62e6f65d4b8185d4c46f00c56de82ac39511e3b2b06fe8",
+      "size": 1510192
     },
     {
       "path": "Textures/UI_T_Battle_Attack_Text.png",
@@ -146,6 +146,36 @@
       "size": 14036
     },
     {
+      "path": "Textures/UI_T_Home_MainMenu_Btn_Training_Text.png",
+      "sha256": "e7aa6d4671e7349ec7c4b1082135cf724583e99516a4809f09b03a25c21df8e9",
+      "size": 8469
+    },
+    {
+      "path": "Textures/UI_T_Home_Smaki_Panel_Event_0001.png",
+      "sha256": "fbab60c85adb127aefec824a1a0a667c877d555801017d225c355285aaf50d16",
+      "size": 415367
+    },
+    {
+      "path": "Textures/UI_T_Home_Smaki_Panel_MainStory.png",
+      "sha256": "5dab3af9aee74be08031c78fbc535e9c242a54a2a070c224a508fc04896c623d",
+      "size": 421184
+    },
+    {
+      "path": "Textures/UI_T_Home_Smaki_Panel_StrongEnemy.png",
+      "sha256": "542ebb5d467ea863b9e3c1c5bdf6a5a87dabc10ce484159769fc3e8f0eab6bba",
+      "size": 207856
+    },
+    {
+      "path": "Textures/UI_T_Home_Smaki_Panel_Training.png",
+      "sha256": "a385b532aa585a1dc9237b96c89d0fdcc379beccbc28c52c7911b48da33a2602",
+      "size": 204517
+    },
+    {
+      "path": "Textures/UI_T_Home_Smaki_Panel_Youma.png",
+      "sha256": "a316447a0133461c2f6c3368db054386e8702a8a356e03e3f6a9f8219ce0fe4f",
+      "size": 198499
+    },
+    {
       "path": "Textures/UI_T_Title_Logo_Company.png",
       "sha256": "bb7943a49fffd651ed2f916ef651728f0609e805546fb077545c8ebd2f1b65b3",
       "size": 304206
@@ -154,6 +184,21 @@
       "path": "Textures/UI_T_Title_Mess_TapToStart.png",
       "sha256": "ad3348eecada91f0cce7884af89ad70aad21a134ac64c1c552867a1074c0d2b7",
       "size": 3356
+    },
+    {
+      "path": "Textures/UI_T_Tutorial_One_Help_0301.png",
+      "sha256": "13f6b44d049c045eb2d4646bae904a99af2e6b2c76a5c8336f97b0a0a6ba2e95",
+      "size": 1394876
+    },
+    {
+      "path": "Textures/UI_T_Tutorial_One_Help_0401.png",
+      "sha256": "da949267cbcddad06f75a90fd5c0e54441e9a96288467ab9f161d9108ce63309",
+      "size": 1108455
+    },
+    {
+      "path": "Textures/UI_T_Tutorial_One_Help_0402.png",
+      "sha256": "ffc38aec435d449f302b4fe7888fb5f1c7cb8b1d9f51fe2783b6b50000a6294c",
+      "size": 1208200
     }
   ]
 }
